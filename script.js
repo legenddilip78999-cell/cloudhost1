@@ -8,7 +8,7 @@ document.getElementById("contactForm").addEventListener("submit", function(e) {
     let message = document.getElementById("message").value;
 
 
-    fetch("https://59uuuxmisc.execute-api.ap-southeast-2.amazonaws.com/contact", {
+    fetch("https://m63o3s9w3h.execute-api.ap-southeast-2.amazonaws.com/contact", {
         method: "POST",
         headers: {
             "Content-Type": "application/json"
